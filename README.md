@@ -92,7 +92,7 @@ A selection of the applications and utilities presented in my [portfolio](https:
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=IkonicDev13&theme=tokyonight&hide_border=true" width="495" alt="Shameer Akram GitHub Streak Stats" />
+<img src="https://streak-stats.demolab.com/?user=Arainix&theme=tokyonight&hide_border=true" width="495" alt="Shameer Akram GitHub Streak Stats" />
 
 </div>
 
