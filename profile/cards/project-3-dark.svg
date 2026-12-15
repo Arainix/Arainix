@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="Unit Converter: Everyday measurement conversions through a simple, accessible UI.">
+<title>Unit Converter: Everyday measurement conversions through a simple, accessible UI.</title>
+<style>
+  text { font-family: ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; fill: #e6edf3; }
+  .m { fill: #8b949e; }
+  .a { animation: pop 12s infinite both; transform-box: fill-box; transform-origin: center; }
+  .f { animation: fade 12s infinite both; }
+  .fl { animation: flip 12s infinite both; transform-box: fill-box; transform-origin: center; }
+  @keyframes pop  { 0% { opacity: 0; transform: scale(.2); } 5% { opacity: 1; transform: scale(1.15); } 7% { transform: scale(1); } 82% { opacity: 1; transform: scale(1); } 90%,100% { opacity: 0; transform: scale(.2); } }
+  @keyframes fade { 0% { opacity: 0; } 6% { opacity: 1; } 84% { opacity: 1; } 92%,100% { opacity: 0; } }
+  @keyframes flip { 0% { opacity: 0; transform: scaleY(0); } 6% { opacity: 1; transform: scaleY(1); } 84% { opacity: 1; transform: scaleY(1); } 92%,100% { opacity: 0; transform: scaleY(0); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="1199" height="129" rx="12" fill="#161b22" stroke="#30363d"/>
+<g class="f" style="animation-delay:0.10s"><text x="28" y="40" font-size="19" font-weight="700" fill="#f0444d">Unit Converter ↗</text>
+    <text x="28" y="70" font-size="14">Everyday measurement conversions through a simple, accessible UI.</text>
+    <circle cx="35" cy="98" r="6" fill="#c42a33"/><text x="48" y="103" font-size="13" class="m">JavaScript</text><rect x="160" y="88" width="84" height="22" rx="11" fill="none" stroke="#30363d"/><text x="202" y="103" font-size="12" text-anchor="middle" class="m">Frontend</text><rect x="252" y="88" width="76" height="22" rx="11" fill="none" stroke="#30363d"/><text x="290" y="103" font-size="12" text-anchor="middle" class="m">Utility</text></g><rect class="a" x="1160" y="24" width="12" height="12" rx="2" fill="#c42a33" style="animation-delay:0.30s"/><rect class="a" x="1144" y="24" width="12" height="12" rx="2" fill="#f0444d" style="animation-delay:0.37s"/><rect class="a" x="1128" y="24" width="12" height="12" rx="2" fill="#ff7a80" style="animation-delay:0.44s"/><rect class="a" x="1112" y="24" width="12" height="12" rx="2" fill="#5c1a1f" style="animation-delay:0.51s"/><rect class="a" x="1160" y="40" width="12" height="12" rx="2" fill="#8f1f27" style="animation-delay:0.58s"/><rect class="a" x="1144" y="40" width="12" height="12" rx="2" fill="#c42a33" style="animation-delay:0.65s"/><rect class="a" x="1128" y="40" width="12" height="12" rx="2" fill="#f0444d" style="animation-delay:0.72s"/><rect class="a" x="1112" y="40" width="12" height="12" rx="2" fill="#ff7a80" style="animation-delay:0.79s"/><rect class="a" x="1160" y="56" width="12" height="12" rx="2" fill="#5c1a1f" style="animation-delay:0.86s"/><rect class="a" x="1144" y="56" width="12" height="12" rx="2" fill="#8f1f27" style="animation-delay:0.93s"/><rect class="a" x="1128" y="56" width="12" height="12" rx="2" fill="#c42a33" style="animation-delay:1.00s"/><rect class="a" x="1112" y="56" width="12" height="12" rx="2" fill="#f0444d" style="animation-delay:1.07s"/>
+<text x="1186" y="120" text-anchor="end" font-size="10" class="m">Sample data</text>
+</svg>

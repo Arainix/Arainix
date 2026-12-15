@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="About me as a git log">
+<title>About me as a git log</title>
+<style>
+  text { font-family: ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; fill: #e6edf3; }
+  .m { fill: #8b949e; }
+  .a { animation: pop 12s infinite both; transform-box: fill-box; transform-origin: center; }
+  .f { animation: fade 12s infinite both; }
+  .fl { animation: flip 12s infinite both; transform-box: fill-box; transform-origin: center; }
+  @keyframes pop  { 0% { opacity: 0; transform: scale(.2); } 5% { opacity: 1; transform: scale(1.15); } 7% { transform: scale(1); } 82% { opacity: 1; transform: scale(1); } 90%,100% { opacity: 0; transform: scale(.2); } }
+  @keyframes fade { 0% { opacity: 0; } 6% { opacity: 1; } 84% { opacity: 1; } 92%,100% { opacity: 0; } }
+  @keyframes flip { 0% { opacity: 0; transform: scaleY(0); } 6% { opacity: 1; transform: scaleY(1); } 84% { opacity: 1; transform: scaleY(1); } 92%,100% { opacity: 0; transform: scaleY(0); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="1199" height="269" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="28" y="34" font-size="13" class="m">$ git log --oneline --graph</text><line x1="44" y1="60" x2="44" y2="220" stroke="#8f1f27" stroke-width="3" class="f" style="animation-delay:0.00s"/><g class="f" style="animation-delay:0.40s">
+      <circle cx="44" cy="60" r="7" fill="#f0444d"/>
+      <text x="70" y="65" font-size="15" fill="#f0444d">d35d590</text>
+      <text x="148" y="65" font-size="15" fill="#c42a33">(HEAD → main)</text>
+      <text x="290" y="65" font-size="15">build multi-tenant POS &amp; restaurant systems</text>
+      <text x="1170" y="65" font-size="13" text-anchor="end" class="m">now</text></g><g class="f" style="animation-delay:0.85s">
+      <circle cx="44" cy="100" r="7" fill="#c42a33"/>
+      <text x="70" y="105" font-size="15" fill="#f0444d">6d4a9b1</text>
+      
+      <text x="148" y="105" font-size="15">learn application architecture &amp; REST API design</text>
+      <text x="1170" y="105" font-size="13" text-anchor="end" class="m">this week</text></g><g class="f" style="animation-delay:1.30s">
+      <circle cx="44" cy="140" r="7" fill="#c42a33"/>
+      <text x="70" y="145" font-size="15" fill="#f0444d">3312cdd</text>
+      
+      <text x="148" y="145" font-size="15">ship School Management System</text>
+      <text x="1170" y="145" font-size="13" text-anchor="end" class="m">last month</text></g><g class="f" style="animation-delay:1.75s">
+      <circle cx="44" cy="180" r="7" fill="#c42a33"/>
+      <text x="70" y="185" font-size="15" fill="#f0444d">12ccfea</text>
+      
+      <text x="148" y="185" font-size="15">launch personal portfolio site</text>
+      <text x="1170" y="185" font-size="13" text-anchor="end" class="m">2025</text></g><g class="f" style="animation-delay:2.20s">
+      <circle cx="44" cy="220" r="7" fill="#c42a33"/>
+      <text x="70" y="225" font-size="15" fill="#f0444d">22d2a54</text>
+      
+      <text x="148" y="225" font-size="15">init: Computer Science student building web apps</text>
+      <text x="1170" y="225" font-size="13" text-anchor="end" class="m">start</text></g>
+<text x="1186" y="260" text-anchor="end" font-size="10" class="m">Sample data</text>
+</svg>

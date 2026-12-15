@@ -1,0 +1,13 @@
+{
+  "name": "ikonicdev13-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.33.5"
+  }
+}

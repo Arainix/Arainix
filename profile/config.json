@@ -1,0 +1,104 @@
+{
+  "username": "IkonicDev13",
+  "name": "SHAMEER",
+  "fullName": "Shameer Akram",
+  "role": "Software Developer · Laravel · PHP · MySQL",
+  "location": "Gujrat, Pakistan",
+  "accent": "red",
+  "about": [
+    {
+      "message": "build multi-tenant POS & restaurant systems",
+      "when": "now"
+    },
+    {
+      "message": "learn application architecture & REST API design",
+      "when": "this week"
+    },
+    {
+      "message": "ship School Management System",
+      "when": "last month"
+    },
+    {
+      "message": "launch personal portfolio site",
+      "when": "2025"
+    },
+    {
+      "message": "init: Computer Science student building web apps",
+      "when": "start"
+    }
+  ],
+  "stack": [
+    "PHP",
+    "Laravel",
+    "MySQL",
+    "JavaScript",
+    "Vue.js",
+    "Livewire",
+    "Inertia.js",
+    "Tailwind CSS",
+    "Bootstrap",
+    "Git",
+    "VS Code",
+    "Postman"
+  ],
+  "projects": [
+    {
+      "name": "School Management System",
+      "url": "https://github.com/IkonicDev13/School-Management-System",
+      "description": "School administration and daily workflows in one structured web app.",
+      "language": "PHP",
+      "tags": [
+        "Laravel",
+        "MySQL"
+      ]
+    },
+    {
+      "name": "Multi-Tenant POS System",
+      "url": "https://shameerakram.dev/",
+      "description": "Point-of-sale operations for many businesses on one platform.",
+      "language": "PHP",
+      "tags": [
+        "Laravel",
+        "Multi-tenancy"
+      ]
+    },
+    {
+      "name": "Unit Converter",
+      "url": "https://github.com/IkonicDev13/Unit-Convertor",
+      "description": "Everyday measurement conversions through a simple, accessible UI.",
+      "language": "JavaScript",
+      "tags": [
+        "Frontend",
+        "Utility"
+      ]
+    },
+    {
+      "name": "Modern Portfolio",
+      "url": "https://github.com/IkonicDev13/Modern-Portfolio",
+      "description": "My personal site: experience, services, projects and contact.",
+      "language": "HTML",
+      "tags": [
+        "Branding",
+        "Web"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "url": "https://shameerakram.dev/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/IkonicDev13"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/shameer-akram-dev/"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:shameerakram27@gmail.com"
+    }
+  ]
+}
