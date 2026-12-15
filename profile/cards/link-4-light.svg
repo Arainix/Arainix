@@ -14,5 +14,5 @@
 <rect x="0.5" y="0.5" width="279" height="63" rx="12" fill="#fffaf8" stroke="#ecd9d5"/>
 <g class="fl" style="animation-delay:0.60s"><rect x="10" y="10" width="260" height="44" rx="10" fill="#d9413a"/>
     <text x="140" y="38" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">Email →</text></g>
-<text x="266" y="54" text-anchor="end" font-size="10" class="m">Sample data</text>
+
 </svg>

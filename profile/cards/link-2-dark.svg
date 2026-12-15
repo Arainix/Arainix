@@ -14,5 +14,5 @@
 <rect x="0.5" y="0.5" width="279" height="63" rx="12" fill="#161b22" stroke="#30363d"/>
 <g class="fl" style="animation-delay:0.20s"><rect x="10" y="10" width="260" height="44" rx="10" fill="#c42a33"/>
     <text x="140" y="38" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">GitHub →</text></g>
-<text x="266" y="54" text-anchor="end" font-size="10" class="m">Sample data</text>
+
 </svg>
