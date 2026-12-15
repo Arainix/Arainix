@@ -34,7 +34,7 @@
   <img src="profile/cards/projects-light.svg" width="100%" alt="Featured projects">
 </picture>
 
-<a href="https://github.com/IkonicDev13/School-Management-System"><picture>
+<a href="https://github.com/Arainix/School-Management-System"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
   <img src="profile/cards/project-1-light.svg" width="100%" alt="School Management System: School administration and daily workflows in one structured web app.">
 </picture></a>
@@ -44,12 +44,12 @@
   <img src="profile/cards/project-2-light.svg" width="100%" alt="Multi-Tenant POS System: Point-of-sale operations for many businesses on one platform.">
 </picture></a>
 
-<a href="https://github.com/IkonicDev13/Unit-Convertor"><picture>
+<a href="https://github.com/Arainix/Unit-Convertor"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
   <img src="profile/cards/project-3-light.svg" width="100%" alt="Unit Converter: Everyday measurement conversions through a simple, accessible UI.">
 </picture></a>
 
-<a href="https://github.com/IkonicDev13/Modern-Portfolio"><picture>
+<a href="https://github.com/Arainix/Modern-Portfolio"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
   <img src="profile/cards/project-4-light.svg" width="100%" alt="Modern Portfolio: My personal site: experience, services, projects and contact.">
 </picture></a>
@@ -57,7 +57,7 @@
 <a href="https://shameerakram.dev/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
   <img src="profile/cards/link-1-light.svg" width="23%" alt="Portfolio">
-</picture></a> <a href="https://github.com/IkonicDev13"><picture>
+</picture></a> <a href="https://github.com/Arainix"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
   <img src="profile/cards/link-2-light.svg" width="23%" alt="GitHub">
 </picture></a> <a href="https://www.linkedin.com/in/shameer-akram-dev/"><picture>

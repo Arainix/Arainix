@@ -1,5 +1,5 @@
 {
-  "username": "IkonicDev13",
+  "username": "Arainix",
   "name": "SHAMEER",
   "fullName": "Shameer Akram",
   "role": "Software Developer · Laravel · PHP · MySQL",
@@ -44,7 +44,7 @@
   "projects": [
     {
       "name": "School Management System",
-      "url": "https://github.com/IkonicDev13/School-Management-System",
+      "url": "https://github.com/Arainix/School-Management-System",
       "description": "School administration and daily workflows in one structured web app.",
       "language": "PHP",
       "tags": [
@@ -64,7 +64,7 @@
     },
     {
       "name": "Unit Converter",
-      "url": "https://github.com/IkonicDev13/Unit-Convertor",
+      "url": "https://github.com/Arainix/Unit-Convertor",
       "description": "Everyday measurement conversions through a simple, accessible UI.",
       "language": "JavaScript",
       "tags": [
@@ -74,7 +74,7 @@
     },
     {
       "name": "Modern Portfolio",
-      "url": "https://github.com/IkonicDev13/Modern-Portfolio",
+      "url": "https://github.com/Arainix/Modern-Portfolio",
       "description": "My personal site: experience, services, projects and contact.",
       "language": "HTML",
       "tags": [
@@ -90,7 +90,7 @@
     },
     {
       "label": "GitHub",
-      "url": "https://github.com/IkonicDev13"
+      "url": "https://github.com/Arainix"
     },
     {
       "label": "LinkedIn",
